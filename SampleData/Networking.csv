@@ -1,0 +1,7 @@
+front,back,tags,difficulty,source
+What is DNS?,Domain Name System — resolves hostnames to IP addresses,"networking, basics",easy,RFC 1035
+What is ARP?,Address Resolution Protocol — maps IP addresses to MAC addresses,"networking, layer2",medium,RFC 826
+"What does TCP provide that UDP doesn't?","Reliable, ordered, connection-oriented delivery with congestion control","networking, transport",medium,RFC 9293
+What is the default HTTPS port?,443,"networking, web",easy,
+What is CIDR notation?,"Classless Inter-Domain Routing, e.g. 192.168.0.0/24 — the suffix is the number of network bits","networking, addressing",hard,RFC 4632
+What is a three-way handshake?,"SYN → SYN-ACK → ACK, establishing a TCP connection","networking, transport",medium,RFC 9293
